@@ -5,7 +5,7 @@ By Shannon Eldridge-Kuehn · Last updated November 7, 2026
 Scripts for building a highly available Talos Linux Kubernetes cluster on a
 three host Proxmox cluster, with Cilium networking, MetalLB load balancing,
 and Envoy Gateway as the front door for web apps.
-Companion repo for the [Cloudy Musings](https://www.shankuehn.io) post
+Companion repo for the [Wrong Roads Worth Taking](https://wrongroadsworthtaking.com) post
 "Talos on Proxmox: What Actually Worked (and the Boot Loop That Taught Me Why)."
 
 ## What you get
