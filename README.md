@@ -1,4 +1,4 @@
-# talos-proxmox-kit
+# Talos Proxmox Kit
 
 By Shannon Eldridge-Kuehn · Last updated November 7, 2026
 
